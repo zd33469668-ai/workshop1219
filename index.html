@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>서울상수초등학교 AI·에듀테크 활용 약속</title>
+    <meta
+      name="description"
+      content="서울특별시교육청 「AI·에듀테크 공교육 도입 및 활용 가이드라인」을 바탕으로 만든 초등학생 참여형 AI·에듀테크 활용 약속 웹앱입니다."
+    />
+    <meta property="og:title" content="서울상수초등학교 AI·에듀테크 활용 약속" />
+    <meta
+      property="og:description"
+      content="서울특별시교육청 「AI·에듀테크 공교육 도입 및 활용 가이드라인」을 바탕으로 만든 초등학생 참여형 AI·에듀테크 활용 약속 웹앱입니다."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="viewport" class="viewport">
+      <div id="stage" class="stage" aria-live="polite">
+        <button
+          id="global-sound-btn"
+          type="button"
+          class="y2k-btn global-sound-btn"
+          data-action="toggle-sound"
+          aria-pressed="true"
+          aria-label="소리 켜짐 (눌러서 끄기)"
+        >
+          🔊 소리 켜짐
+        </button>
+        <main id="screen-root" class="screen-root"></main>
+        <footer id="taskbar" class="taskbar" aria-label="작업 표시줄과 배지 현황"></footer>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
