@@ -125,17 +125,63 @@ window.APP_DATA = {
         audioAiGenerated: false,
       },
       description: "배움의 주인은 나이며, 기술을 스스로 판단해 활용해요.",
+      descriptionTitle: "내가 주인이 되어 배워요!",
+      descriptionCaption: "내 생각을 먼저 쓰고, 스스로 확인해요",
+      descriptionPoints: [
+        { emoji: "💭", label: "내 생각 먼저" },
+        { emoji: "📖", label: "책으로 확인" },
+        { emoji: "🌱", label: "성장 돌아보기" },
+      ],
       descriptionSource: "핵심 가치 · 15쪽",
       descriptionAudio: "",
       descriptionAudioAiGenerated: false,
       mission: {
-        enabled: false,
-        question: "",
+        enabled: true,
+        type: "order",
+        badgeLabel: "미션",
+        emoji: "📝",
+        title: "디벗으로 공부하는 바른 순서 맞히기",
+        situation: "국어 숙제를 하려고 책상 앞에 앉아 디벗을 켰어요.",
+        instruction:
+          "스스로 배우고 확인하는 흐름에 맞게 카드를 1번째부터 차례대로 눌러요.",
+        deviceHeader: "나의 디벗 · 오늘의 공부 순서표",
+        wrongHint:
+          "디벗을 켜서 바로 찾기 전에 내 생각부터 먼저 정리해 보면 어떨까요?",
+        completeTitle: "미션 완료!",
+        learnedPoint:
+          "디벗을 쓰기 전에 스스로 먼저 생각하고, 찾은 내용은 책으로 확인하며 나의 성장 기록까지 살펴볼 때 배움의 주인이 될 수 있어요.",
+        nextButtonText: "약속 보러 가기",
+        question: "디벗으로 공부하는 바른 순서 맞히기",
         image: "",
         aiGenerated: false,
         audio: "",
         audioAiGenerated: false,
-        choices: [],
+        choices: [
+          {
+            emoji: "🔍",
+            text: "디벗으로 궁금한 내용 찾아 살펴보기",
+            shortLabel: "디벗으로 찾기",
+            order: 2,
+          },
+          {
+            emoji: "🌱",
+            text: "학습 기록을 보며 내가 얼마나 자랐는지 돌아보기",
+            shortLabel: "성장 돌아보기",
+            order: 4,
+          },
+          {
+            emoji: "📝",
+            text: "공책에 내 생각과 궁금한 점 먼저 적어 보기",
+            shortLabel: "내 생각 적기",
+            order: 1,
+          },
+          {
+            emoji: "📖",
+            text: "찾은 내용이 맞는지 교과서나 선생님께 확인하기",
+            shortLabel: "책·선생님 확인",
+            order: 3,
+          },
+        ],
       },
       promises: [
         {
@@ -216,17 +262,71 @@ window.APP_DATA = {
         audioAiGenerated: false,
       },
       description: "기술 자체가 아닌 나의 배움과 성장에 도움이 될 때 써요.",
+      descriptionTitle: "배움의 목표를 향해 쏙!",
+      descriptionCaption: "공부에 꼭 필요할 때 알맞게 써요",
+      descriptionPoints: [
+        { emoji: "🎯", label: "목표에 집중" },
+        { emoji: "📚", label: "공부 도구로" },
+        { emoji: "⏰", label: "필요할 때만" },
+      ],
       descriptionSource: "핵심 가치 · 15쪽",
       descriptionAudio: "",
       descriptionAudioAiGenerated: false,
       mission: {
-        enabled: false,
-        question: "",
+        enabled: true,
+        type: "multi-select",
+        badgeLabel: "미션",
+        emoji: "🎯",
+        title: "공부 목표에 맞는 도구만 골라 켜기",
+        situation:
+          "과학 시간, '배추흰나비의 한살이'를 조사하려고 디벗을 켰어요.",
+        instruction:
+          "오늘의 공부 목표에 꼭 필요한 학습 도구 3가지만 눌러서 켜요.",
+        deviceHeader: "오늘의 수업 디벗 · 배추흰나비 관찰하기",
+        slotLabel: "공부 도구",
+        wrongHint:
+          "재미있어 보여도 오늘 과학 공부 목표와 관련 없는 앱은 잠시 쉬게 해 두어요.",
+        completeTitle: "미션 완료!",
+        learnedPoint:
+          "디벗은 수업을 돕는 도구이므로 재미나 호기심이 아닌 오늘의 학습 목표에 맞게 써야 해요.",
+        nextButtonText: "약속 보러 가기",
+        question: "공부 목표에 맞는 도구만 골라 켜기",
         image: "",
         aiGenerated: false,
         audio: "",
         audioAiGenerated: false,
-        choices: [],
+        choices: [
+          {
+            emoji: "🦋",
+            text: "곤충 백과사전으로 한살이 찾기",
+            shortLabel: "곤충 백과사전",
+            correct: true,
+          },
+          {
+            emoji: "🎮",
+            text: "우주선 피하기 미니 게임하기",
+            shortLabel: "미니 게임",
+            correct: false,
+          },
+          {
+            emoji: "📷",
+            text: "나비 관찰 일지 사진 정리하기",
+            shortLabel: "관찰 일지 사진",
+            correct: true,
+          },
+          {
+            emoji: "🎬",
+            text: "인기 댄스 짧은 영상 구경하기",
+            shortLabel: "짧은 영상",
+            correct: false,
+          },
+          {
+            emoji: "🗒️",
+            text: "과학 배움 공책에 알게 된 점 쓰기",
+            shortLabel: "배움 공책",
+            correct: true,
+          },
+        ],
       },
       promises: [
         {
@@ -307,17 +407,67 @@ window.APP_DATA = {
         audioAiGenerated: false,
       },
       description: "누구도 빠지지 않고 모든 친구가 함께 배우고 참여해요.",
+      descriptionTitle: "우리 모두 사이좋게 함께!",
+      descriptionCaption: "친구와 마음을 나누며 같이 성장해요",
+      descriptionPoints: [
+        { emoji: "🤝", label: "친구와 협력" },
+        { emoji: "💬", label: "고운 말 쓰기" },
+        { emoji: "🌈", label: "함께 자라기" },
+      ],
       descriptionSource: "핵심 가치 · 15쪽",
       descriptionAudio: "",
       descriptionAudioAiGenerated: false,
       mission: {
-        enabled: false,
-        question: "",
+        enabled: true,
+        type: "chat-reply",
+        badgeLabel: "미션",
+        emoji: "💬",
+        title: "속상한 말을 친절한 말로 바꾸기",
+        situation:
+          "모둠 조사 중, 민수가 채팅방에 '나도 화면을 같이 보면서 참여하고 싶어'라고 썼어요.",
+        instruction:
+          "친구와 함께 배우며 존중하는 다정한 답장 카드 하나를 눌러 보내요.",
+        deviceHeader: "3학년 모둠 채팅방 · 지우와 민수",
+        chatIncoming: {
+          speaker: "민수",
+          emoji: "🙋",
+          text: "지우야, 나도 화면을 같이 보면서 내 생각을 적어 보고 싶어!",
+        },
+        chatDraftLabel:
+          "고치기 전 말: \"야, 너는 느리니까 그냥 구경만 해.\"",
+        wrongHint:
+          "혼자만 빠르게 끝내거나 친구를 구경만 하게 하면 친구가 속상하고 함께 배울 수 없어요.",
+        completeTitle: "미션 완료!",
+        learnedPoint:
+          "친구를 배려하는 다정한 말로 서로 협력할 때 모두가 함께 참여하고 성장할 수 있어요.",
+        nextButtonText: "약속 보러 가기",
+        question: "속상한 말을 친절한 말로 바꾸기",
         image: "",
         aiGenerated: false,
         audio: "",
         audioAiGenerated: false,
-        choices: [],
+        choices: [
+          {
+            emoji: "💨",
+            text: "내가 더 빠르니까 다 끝낸 뒤 나중에 보여 줄게.",
+            correct: false,
+          },
+          {
+            emoji: "🤝",
+            text: "좋아! 화면을 같이 보면서 네 생각도 꼭 적어 보자.",
+            correct: true,
+          },
+          {
+            emoji: "🤫",
+            text: "틀리면 고치기 힘드니까 조용히 보고만 있어.",
+            correct: false,
+          },
+          {
+            emoji: "✋",
+            text: "이 부분은 내 담당이니까 다음 활동 때 참여해.",
+            correct: false,
+          },
+        ],
       },
       promises: [
         {
@@ -398,17 +548,71 @@ window.APP_DATA = {
         audioAiGenerated: false,
       },
       description: "몸과 마음, 소중한 개인정보를 위험에서 안전하게 지켜요.",
+      descriptionTitle: "나와 개인정보를 철통 방어!",
+      descriptionCaption: "소중한 정보와 마음을 스스로 지켜요",
+      descriptionPoints: [
+        { emoji: "🔒", label: "개인정보 비밀" },
+        { emoji: "🚫", label: "딴짓 멈추기" },
+        { emoji: "🙋", label: "어른께 알림" },
+      ],
       descriptionSource: "핵심 가치 · 15쪽",
       descriptionAudio: "",
       descriptionAudioAiGenerated: false,
       mission: {
-        enabled: false,
-        question: "",
+        enabled: true,
+        type: "privacy-hide",
+        badgeLabel: "미션",
+        emoji: "🔒",
+        title: "사진 속 개인정보 찾아 가리기",
+        situation:
+          "현장체험학습 사진을 학급 게시판에 올리려고 디벗 사진첩을 열었어요.",
+        instruction:
+          "사진을 올리기 전에 남에게 보이면 안 되는 개인정보 3곳을 찾아 눌러 가려요.",
+        deviceHeader: "학급 게시판 사진 올리기 · 가리기 편집기",
+        sceneTitle: "📸 현장체험학습 기념사진 미리보기",
+        wrongHint:
+          "꽃이나 학용품은 괜찮아요! 내 이름이나 전화번호, 집 주소가 드러나는 곳을 가려야 해요.",
+        completeTitle: "미션 완료!",
+        learnedPoint:
+          "이름·전화번호·집 주소 같은 소중한 개인정보는 올리기 전에 꼭 가려 나를 안전하게 지켜야 해요.",
+        nextButtonText: "약속 보러 가기",
+        question: "사진 속 개인정보 찾아 가리기",
         image: "",
         aiGenerated: false,
         audio: "",
         audioAiGenerated: false,
-        choices: [],
+        choices: [
+          {
+            emoji: "📛",
+            text: "옷에 달린 이름표 (3학년 김지우)",
+            shortLabel: "이름표 가림",
+            correct: true,
+          },
+          {
+            emoji: "🌻",
+            text: "교실 창가의 노란 해바라기 화분",
+            shortLabel: "화분",
+            correct: false,
+          },
+          {
+            emoji: "📞",
+            text: "가방 위 전화번호 표 (010-○○○○-△△△△)",
+            shortLabel: "전화번호 가림",
+            correct: true,
+          },
+          {
+            emoji: "🖍️",
+            text: "책상 위에 놓인 색연필과 공책",
+            shortLabel: "색연필·공책",
+            correct: false,
+          },
+          {
+            emoji: "🏠",
+            text: "사진 뒤 우리 집 도로명 주소 표지판",
+            shortLabel: "집 주소 가림",
+            correct: true,
+          },
+        ],
       },
       promises: [
         {
@@ -489,17 +693,78 @@ window.APP_DATA = {
         audioAiGenerated: false,
       },
       description: "활용 여부와 출처를 솔직하게 밝혀 서로 믿음을 지켜요.",
+      descriptionTitle: "출처를 밝혀 당당하고 맑게!",
+      descriptionCaption: "정직한 약속으로 믿음을 쌓아가요",
+      descriptionPoints: [
+        { emoji: "📋", label: "규칙 확인" },
+        { emoji: "🏷️", label: "출처 밝히기" },
+        { emoji: "✨", label: "내 생각 구분" },
+      ],
       descriptionSource: "핵심 가치 · 15쪽",
       descriptionAudio: "",
       descriptionAudioAiGenerated: false,
       mission: {
-        enabled: false,
-        question: "",
+        enabled: true,
+        type: "match-drop",
+        badgeLabel: "미션",
+        emoji: "🏷️",
+        title: "가져온 자료에 출처 붙이기",
+        situation:
+          "바다거북 보호하기 발표 자료를 다 만들고 선생님께 내기 전에 살펴보고 있어요.",
+        instruction:
+          "각 칸의 내용에 어울리는 꼬리표를 끌어다 놓거나 눌러서 붙여요.",
+        deviceHeader: "내 발표 자료 · 바다거북을 지켜요",
+        wrongHint:
+          "남이 만든 자료에는 어디서 가져왔는지 출처를, 내가 직접 쓴 글에는 내 생각임을 솔직하게 표시해요.",
+        completeTitle: "미션 완료!",
+        learnedPoint:
+          "가져온 자료의 출처를 정직하게 밝히고 내가 스스로 생각한 부분과 구분해 쓰면 믿음이 자라요.",
+        nextButtonText: "약속 보러 가기",
+        question: "가져온 자료에 출처 붙이기",
         image: "",
         aiGenerated: false,
         audio: "",
         audioAiGenerated: false,
-        choices: [],
+        slots: [
+          {
+            slot: 1,
+            emoji: "📸",
+            title: "가져온 사진과 설명",
+            detail: "국립생태원에서 찾은 바다거북 사진과 먹이 정보",
+          },
+          {
+            slot: 2,
+            emoji: "✍️",
+            title: "내가 직접 쓴 다짐",
+            detail: "바다 쓰레기를 줄이고 분리배출을 실천하겠다는 내 생각",
+          },
+        ],
+        choices: [
+          {
+            emoji: "🙈",
+            text: "출처는 지우고 내가 다 썼다고 적기",
+            shortLabel: "출처 지우기",
+            slot: 0,
+          },
+          {
+            emoji: "💭",
+            text: "내가 스스로 생각해서 쓴 글이에요",
+            shortLabel: "내가 쓴 생각",
+            slot: 2,
+          },
+          {
+            emoji: "🏷️",
+            text: "출처: 국립생태원 누리집에서 가져옴",
+            shortLabel: "출처: 국립생태원",
+            slot: 1,
+          },
+          {
+            emoji: "🤖",
+            text: "자료 출처 없이 예쁜 스티커만 붙이기",
+            shortLabel: "스티커만 붙이기",
+            slot: 0,
+          },
+        ],
       },
       promises: [
         {
